@@ -1,0 +1,69 @@
+# INSTALACIÓN - YouTube Subtitle Downloader
+
+## 1. Instalar dependencias
+
+Abre PowerShell y ejecuta:
+
+```powershell
+pip install youtube-transcript-api yt-dlp
+```
+
+## 2. Ejecutar el script
+
+### Opción A: Desde terminal
+```powershell
+python D:\Users\cra\Desktop\scripts25\youtube_subtitle_downloader.py
+```
+
+### Opción B: Doble-click en el archivo .bat
+```
+youtube_downloader.bat
+```
+
+## 3. Uso
+
+1. Se abrirá una ventana GUI
+2. Pega la URL del video de YouTube
+3. Selecciona idioma (Español / English / Auto)
+4. Click en "Descargar Subtítulos"
+5. El archivo TXT se guardará en: D:\Users\cra\Desktop\AI-Security-Research\
+
+## Formato del archivo guardado
+
+```
+Título-del-video_20260315_143022.txt
+```
+
+Contiene:
+- Metadata del video (título, URL, idioma, fecha)
+- Transcripción completa en texto plano
+- Preview en la interfaz
+
+## Troubleshooting
+
+### Error: "Dependencia faltante"
+→ Ejecuta: `pip install youtube-transcript-api yt-dlp`
+
+### Error: "Los subtítulos están deshabilitados"
+→ El video no tiene subtítulos disponibles (ni automáticos ni manuales)
+
+### Error: "No hay subtítulos en idioma X"
+→ Cambia a "Auto" para obtener el primer idioma disponible
+
+### Error: "URL inválida"
+→ Verifica que la URL sea de YouTube (youtube.com/watch?v=... o youtu.be/...)
+
+## Formatos de URL soportados
+
+✅ https://www.youtube.com/watch?v=VIDEO_ID
+✅ https://youtu.be/VIDEO_ID
+✅ https://www.youtube.com/embed/VIDEO_ID
+✅ https://m.youtube.com/watch?v=VIDEO_ID
+
+## Casos de uso para AI Security Research
+
+- Transcripciones de charlas técnicas (DEF CON, Black Hat)
+- Tutoriales de pentesting
+- Conferencias sobre LLMs y AI Security
+- Videos educativos OWASP/MITRE
+- Feeds para LLM local (análisis de contenido técnico)
