@@ -44,9 +44,7 @@ python youtube_subtitle_downloader.py
 ## Output
 
 **Ubicación:**
-```
-D:\Users\cra\Desktop\geopolitica economica\
-```
+determinar generalmente en el futuro
 
 **Formato archivo:**
 ```
